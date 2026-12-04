@@ -1,7 +1,5 @@
 # YouTube Video Card for Home Assistant
 
-This is a fork of the original by Loryan Strant (as below). It fixes a small issue to prevent the card picker jumping to this card, rickroll style (!), every time the card picker is opened.
-
 [![HACS](https://img.shields.io/badge/HACS-Custom-41BDF5?style=flat-square)](https://github.com/hacs/integration)
 [![Release](https://img.shields.io/github/v/release/loryanstrant/ha-youtubevideocard?style=flat-square)](https://github.com/loryanstrant/ha-youtubevideocard/releases)
 [![Release date](https://img.shields.io/github/release-date/loryanstrant/ha-youtubevideocard?style=flat-square)](https://github.com/loryanstrant/ha-youtubevideocard/releases)
@@ -24,7 +22,7 @@ On a dashboard — a borderless playlist alongside a single video:
 
 ![YouTube Video Card on a dashboard](images/YouTube%20card%20both%20options.png)
 
-Add it straight from the card picker, with a live preview:
+Add it straight from the card picker:
 
 ![YouTube Video Card in the Add Card picker](images/YouTube%20card%20picker.png)
 
@@ -57,7 +55,7 @@ Configure it with the visual editor (shown with the live preview):
 
 ## Usage
 
-Add it straight from your dashboard's **+ Add Card** picker (search for "YouTube Video Card" — it shows a live preview), and configure it with the built-in **visual editor**. You can also edit the YAML directly.
+Add it straight from your dashboard's **+ Add Card** picker (search for "YouTube Video Card"), and configure it with the built-in **visual editor**. You can also edit the YAML directly.
 
 ### Visual editor
 
